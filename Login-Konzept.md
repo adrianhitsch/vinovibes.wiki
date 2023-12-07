@@ -1,5 +1,3 @@
-Ja, es ist durchaus möglich und üblich, Spring Security für die Backend-Sicherheit in einer Anwendung zu verwenden, die ein React-Frontend hat. Spring Security bietet robuste Authentifizierungs- und Autorisierungsfunktionen, die sich gut für deine Anforderungen an einen sicheren Login, Registrierung, E-Mail-Verifizierung und Passwort-Wiederherstellung eignen. Hier ist ein grundlegender Überblick, wie du dies umsetzen kannst:
-
 1. **Spring Security Konfiguration**:
    - Integriere Spring Security in dein Spring Boot-Projekt.
    - Konfiguriere Spring Security für die Authentifizierung, möglicherweise mit einem benutzerdefinierten UserDetailsService, um Benutzerdetails aus der Datenbank abzurufen.
