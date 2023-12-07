@@ -1,1 +1,1 @@
-VinoVibes ist eine Anwendung von Alexander, Cornelius und Adrian.
+© VinoVibes 2023
